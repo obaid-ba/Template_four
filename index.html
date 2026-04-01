@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="./imgs/dash.png">
+    <link rel="stylesheet" href="./dist/style.css">
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/framework.css">
+    <title>Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;500&#038;display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="page flex"> 
+    <div class="sidebar bg-white p-[20px] relative">
+      <h3 class="relative text-center mt-0 font-bold">Obaid Allah</h3>
+      <ul>
+        <li>
+          <a class="active flex items-center text-[14px] text-black rounded-[6px] p-[10px]" href="index.html">
+            <i class="fa-solid fa-chart-line"></i>
+            <span>Dashboard</span>
+          </a>
+        </li>
+        <li>
+          <a class=" flex items-center text-[14px] text-black rounded-[6px] p-[10px]" href="settings.html">
+            <i class="fa-solid fa-gear fa-fw"></i>
+            <span>Settings</span>
+          </a>
+        </li>
+        <li>
+          <a class=" flex items-center text-[14px] text-black rounded-[6px] p-[10px]" href="profile.html">
+            <i class="fa-solid fa-user fa-fw"></i>
+            <span>Profile</span>
+          </a>
+        </li>
+        <li>
+          <a class=" flex items-center text-[14px] text-black rounded-[6px] p-[10px]" href="projects.html">
+            <i class="fa-solid fa-diagram-project fa-fw"></i>
+            <span>Projects</span>
+          </a>
+        </li>
+        <li>
+          <a class=" flex items-center text-[14px] text-black rounded-[6px] p-[10px]" href="courses.html">
+            <i class="fa-solid fa-graduation-cap fa-fw"></i>
+            <span>Courses</span>
+          </a>
+        </li>
+        <li>
+          <a class="flex items-center text-[14px] text-black rounded-[6px] p-[10px]" href="friends.html">
+            <i class="fa-regular fa-circle-user fa-fw"></i>
+            <span>Friends</span>
+          </a>
+        </li>
+        <li>
+          <a class=" flex items-center text-[14px] text-black rounded-[6px] p-[10px]" href="files.html">
+            <i class="fa-regular fa-file fa-fw"></i>
+            <span>Files</span>
+          </a>
+        </li>
+        <li>
+          <a class=" flex items-center text-[14px] text-black rounded-[6px] p-[10px]" href="plans.html">
+            <i class="fa-regular fa-credit-card fa-fw"></i>
+            <span>Plans</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+    <div class="content w-full">
+      <!-- Start Head -->   
+      <div class="head bg-white p-[15px] between-flex">
+        <div class="search relative">
+          <input class="p-[10px]" type="search" placeholder="Search...">
+        </div>
+        <div class="icons flex items-center">
+          <span class="night">
+            <i class="fa-solid fa-moon fa-lg" id="moon"></i>
+          </span>
+          <span class="notification relative">
+            <i class="fa-regular fa-bell fa-lg"></i>
+          </span>
+          <img src="./imgs/avatar.png" alt="">
+        </div>
+      </div>
+      <!-- End Head -->
+        <h1 class="relative">Dashboard</h1>
+        <div class="wrapper grid gap-[20px]">
+          <!-- Start Welcome Widget -->
+          <div class="welcome bg-white rounded-[10px] block-mobile txt-c-mobile">
+            <div class="intro p-[20px] flex justify-between bg-[#eee]">
+              <div>
+                <h2 class="m-0 text-2xl font-bold">Welcome</h2>
+                <p class="text-[grey] mt-[5px]">Obaid</p>
+              </div>
+              <img class="hide-mobile" src="./imgs/welcome.png" alt="">
+            </div>
+            <img src="./imgs/avatar.png" alt="user" class="avatar">
+            <div class="body text-center flex p-[20px] mt-[20px] mb-[20px] block-mobile">
+              <div>Obaid Allah Ben Ali <span class="block text-[grey] text-[14px] mt-[10px]" >Developer</span></div>
+              <div>80 <span class="block text-[grey] text-[14px] mt-[10px]">Projects</span></div>
+              <div>$8500<span class="block text-[grey] text-[14px] mt-[10px]">Earned</span></div>
+            </div>
+            <a href="profile.html" class="visit block text-[14px] font-semibold  bg-[--blue-color] text-white w-fit btn-shape">Visite Profile</a>
+          </div>
+          <!-- End Welcome Widget -->
+          <!-- Start Quick Draft Widge -->
+          <div class="quick-draft p-[20px] bg-white rounded-[10px]">
+            <h2 class="mt-0 mb-[10px]">Quick Draft</h2>
+            <p class="mt-0 mb-[20px] text-[#888] text-[15px]">Write A Draft For Your Ideas</p>
+            <form>
+              <input class="block mb-[20px] w-full p-[10px] border-none bg-[#eee] rounded-[6px]" type="text" placeholder="Title">
+              <textarea class="block mb-[20px] w-full p-[10px] border-none bg-[#eee] rounded-[6px]" placeholder="Your Thought"></textarea>
+              <input class="save block text-[14px] font-semibold bg-[--blue-color] text-white w-fit btn-shape border-none" type="submit" value="Save">
+            </form>
+          </div>
+          <!-- End Quick Draft Widge -->
+          <!-- Start Targets -->
+          <div class="targets p-[20px] bg-white rounded-[10px]">
+            <h2 class="mt-0 mb-[10px]">Yearly Targets</h2>
+            <p class="text-[--grey-color] mt-0 mb-[20px] text-[15px]">Targets Of The Year</p>
+            <div class="target-row money mb-[20px] flex items-center">
+              <div class="icon center-flex">
+                <i class="fa-solid fa-dollar-sign fa-lg text-[--blue-color]"></i>
+              </div>
+              <div class="details">
+                <span class="text-[14px] text-[--grey-color]">Money</span>
+                <span class="block mt-[5px] mb-[10px] font-bold">$1000...</span>
+                <div class="progress relative">
+                  <span class="bg-[--blue-color] money" style="width: 40%">
+                    <span class="bg-[--blue-color]">40%</span>
+                  </span>
+                </div>
+              </div>
+            </div>
+            <div class="target-row project mb-[20px] flex items-center">
+              <div class="icon center-flex">
+                <i class="fa-solid fa-code fa-lg text-[--orange-color]"></i>
+              </div>
+              <div class="details">
+                <span class="text-[14px] text-[--grey-color]">Money</span>
+                <span class="block mt-[5px] mb-[10px] font-bold">$1000...</span>
+                <div class="progress relative">
+                  <span class="bg-[--orange-color] project" style="width: 90%">
+                    <span class="bg-[--orange-color]">90%</span>
+                  </span>
+                </div>
+              </div>
+            </div>
+            <div class="target-row team mb-[20px] flex items-center">
+              <div class="icon center-flex">
+                <i class="fa-solid fa-user fa-lg text-[--green-color]"></i>
+              </div>
+              <div class="details">
+                <span class="text-[14px] text-[--grey-color]">Money</span>
+                <span class="block mt-[5px] mb-[10px] font-bold">$1000...</span>
+                <div class="progress relative">
+                  <span class="bg-[--green-color] team" style="width: 20%">
+                    <span class="bg-[--green-color]">20%</span>
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- End Targets -->
+          <!-- Start Ticket -->
+          <div class="tickets p-[20px] bg-white rounded-[10px]">
+            <h2 class="mt-0 mb-[10px]">Tickets Statistics</h2>
+            <p class="mt-0 mb-[20px] text-[--grey-color] text-[15px]">Everything About Support Tickets</p>
+            <div class="flex text-center gap-[20px] flex-wrap">
+              <div class="box p-[20px] rounded-[10px] text-[13px] text-[--grey-color]">
+                <i class="fa-regular fa-rectangle-list fa-2x mb-[10px] text-[--orange-color]"></i>
+                <span class="block text-black font-bold text-[25px] mb-[5px]">3500</span>
+                Total
+              </div>
+              <div class="box p-[20px] rounded-[10px] text-[13px] text-[--grey-color]">
+                <i class="fa-solid fa-spinner fa-2x mb-[10px] text-[--blue-color]"></i>
+                <span class="block text-black font-bold text-[25px] mb-[5px]">500</span>
+                Total
+              </div>
+              <div class="box p-[20px] rounded-[10px] text-[13px] text-[--grey-color]">
+                <i class="fa-regular fa-circle-check fa-2x mb-[10px] text-[--green-color]"></i>
+                <span class="block text-black font-bold text-[25px] mb-[5px]">100</span>
+                Closed
+              </div>
+              <div class="box p-[20px] rounded-[10px] text-[13px] text-[--grey-color]">
+                <i class="fa-regular fa-rectangle-xmark fa-2x mb-[10px] text-[--orange-color]"></i>
+                <span class="block text-black font-bold text-[25px] mb-[5px]">400</span>
+                Total
+              </div>
+            </div>
+          </div>
+          <!-- End Ticket -->
+          <!-- Start Latest News -->
+          <div class="latest-news p-[20px] bg-white rounded-[10px] sm:text-center ">
+            <h2 class="mt-0 mb-[20px]">Latest News</h2>
+            <div class="news-row flex items-center">
+              <img src="./imgs/news-01.png" alt="">
+              <div class="info">
+                <h3>Created SASS Section</h3>
+                <p class="m-0 text-[14px] text-[--grey-color]">New SASS Examples & Tutorials</p>
+              </div>
+              <div class="btn-shape bg-[#eee] text-[13px] label">3 Days Ago</div>
+            </div>
+            <div class="news-row flex items-center">
+              <img src="./imgs/news-02.png" alt="">
+              <div class="info">
+                <h3>Created SASS Section</h3>
+                <p class="m-0 text-[14px] text-[--grey-color]">New SASS Examples & Tutorials</p>
+              </div>
+              <div class="btn-shape bg-[#eee] text-[13px] label">3 Days Ago</div>
+            </div>
+            <div class="news-row flex items-center">
+              <img src="./imgs/news-03.png" alt="">
+              <div class="info">
+                <h3>Created SASS Section</h3>
+                <p class="m-0 text-[14px] text-[--grey-color]">New SASS Examples & Tutorials</p>
+              </div>
+              <div class="btn-shape bg-[#eee] text-[13px] label">3 Days Ago</div>
+            </div>
+            <div class="news-row flex items-center">
+              <img src="./imgs/news-04.png" alt="">
+              <div class="info">
+                <h3>Created SASS Section</h3>
+                <p class="m-0 text-[14px] text-[--grey-color]">New SASS Examples & Tutorials</p>
+              </div>
+              <div class="btn-shape bg-[#eee] text-[13px] label">3 Days Ago</div>
+            </div>
+          </div>
+          <!-- End Latest News -->
+          <!-- Start Tasks -->
+          <div class="tasks p-[20px] bg-white rounded-[10px]">
+            <h2 class="mt-0 mb-[20px]">Latest Tasks</h2>
+            <div class="task-row between-flex">
+              <div class="info">
+                <h3 class="mt-0 mb-[5px] text-[15px]">Record One New Video</h3>
+                <p class="m-0 text-[--grey-color]">Record Python Create Exe Project</p>
+              </div>
+              <i class="fa-regular fa-trash-can delete"></i>
+            </div>
+            <div class="task-row between-flex">
+              <div class="info">
+                <h3 class="mt-0 mb-[5px] text-[15px]">Record One New Video</h3>
+                <p class="m-0 text-[--grey-color]">Record Python Create Exe Project</p>
+              </div>
+              <i class="fa-regular fa-trash-can delete"></i>
+            </div>
+            <div class="task-row between-flex done">
+              <div class="info">
+                <h3 class="mt-0 mb-[5px] text-[15px]">Record One New Video</h3>
+                <p class="m-0 text-[--grey-color]">Record Python Create Exe Project</p>
+              </div>
+              <i class="fa-regular fa-trash-can delete"></i>
+            </div>
+            <div class="task-row between-flex">
+              <div class="info">
+                <h3 class="mt-0 mb-[5px] text-[15px]">Record One New Video</h3>
+                <p class="m-0 text-[--grey-color]">Record Python Create Exe Project</p>
+              </div>
+              <i class="fa-regular fa-trash-can delete"></i>
+            </div>
+          </div>
+          <!-- End Tasks -->
+          <!-- Start Top Search Word Widget  -->
+          <div class="search-items p-[20px] bg-white rounded-[10px]">
+            <h2 class="mt-0 mb-[20px]">Top Search Items</h2>
+            <div class="items-head flex justify-between text-[--grey-color] mb-[10px]">
+              <div>Keyword</div>
+              <div>Search</div>
+            </div>
+            <div class="items flex justify-between pt-[15px] pb-[15px]">
+              <span>Programming</span>
+              <span class="bg-[#eee] text-[13px] btn-shape">220</span>
+            </div>
+            <div class="items flex justify-between pt-[15px] pb-[15px]">
+              <span>JavaScript</span>
+              <span class="bg-[#eee] text-[13px] btn-shape">220</span>
+            </div>
+            <div class="items flex justify-between pt-[15px] pb-[15px]">
+              <span>PHP</span>
+              <span class="bg-[#eee] text-[13px] btn-shape">220</span>
+            </div>
+            <div class="items flex justify-between pt-[15px] pb-[15px]">
+              <span>HTML</span>
+              <span class="bg-[#eee] text-[13px] btn-shape">220</span>
+            </div>
+            <div class="items flex justify-between pt-[15px] pb-[15px]">
+              <span>CSS</span>
+              <span class="bg-[#eee] text-[13px] btn-shape">220</span>
+            </div>
+          </div>
+          <!-- End Top Search Word Widget  -->
+          <!-- Start Latest Uploads -->
+          <div class="latest-uploads p-[20px] bg-white rounded-[10px]">
+            <h2 class="mt-0 mb-[20px]">Latest Uploads</h2>
+            <ul>
+              <li class="between-flex pb-[10px] mb-[10px]">
+                <div class="flex items-center">
+                  <img class="mr-[10px]" src="./imgs/pdf.svg" alt="">
+                  <div>
+                    <span class="block">my-file.pdf</span>
+                    <span class="text-[15px] text-[--grey-color]">Obaid</span>
+                  </div>
+                </div>
+                <div class="bg-[#eee] btn-shape text-[13px]">2.9mb</di>
+              </li>
+              <li class="between-flex pb-[10px] mb-[10px]">
+                <div class="flex items-center">
+                  <img class="mr-[10px]" src="./imgs/avi.svg" alt="">
+                  <div>
+                    <span class="block">My-Video-File.avi</span>
+                    <span class="text-[15px] text-[--grey-color]">Obaid</span>
+                  </div>
+                </div>
+                <div class="bg-[#eee] btn-shape text-[13px]">4.9mb</di>
+              </li>
+              <li class="between-flex pb-[10px] mb-[10px]">
+                <div class="flex items-center">
+                  <img class="mr-[10px]" src="./imgs/psd.svg" alt="">
+                  <div>
+                    <span class="block">My-Psd-File.pdf</span>
+                    <span class="text-[15px] text-[--grey-color]">Obaid</span>
+                  </div>
+                </div>
+                <div class="bg-[#eee] btn-shape text-[13px]">4.5mb</di>
+              </li>
+              <li class="between-flex pb-[10px] mb-[10px]">
+                <div class="flex items-center">
+                  <img class="mr-[10px]" src="./imgs/zip.svg" alt="">
+                  <div>
+                    <span class="block">My-Zip-File.pdf</span>
+                    <span class="text-[15px] text-[--grey-color]">Obaid</span>
+                  </div>
+                </div>
+                <div class="bg-[#eee] btn-shape text-[13px]">8.9mb</di>
+              </li>
+              <li class="between-flex pb-[10px] mb-[10px]">
+                <div class="flex items-center">
+                  <img class="mr-[10px]" src="./imgs/dll.svg" alt="">
+                  <div>
+                    <span class="block">My-DLL-File.pdf</span>
+                    <span class="text-[15px] text-[--grey-color]">Obaid</span>
+                  </div>
+                </div>
+                <div class="bg-[#eee] btn-shape text-[13px]">4.9mb</di>
+              </li>
+            </ul>
+          </div>
+          <!-- End Latest Uploads -->
+          <!-- Start Last Project Progress Widget -->
+          <div class="last-project p-[20px] bg-white rounded-[10px] relative">
+            <h2 class="mt-0 mb-[20px]">Last Project Progress</h2>
+            <ul class="m-0 relative">
+              <li class="mt-[25px] flex items-center">Got The Project</li>
+              <li class="mt-[25px] flex items-center">Started The Project</li>
+              <li class="mt-[25px] flex items-center">The projects About To Finish</li>
+              <li class="mt-[25px] flex items-center" >Test The Project</li>
+              <li class="mt-[25px] flex items-center">Finish The Project & Get Money </li>
+            </ul>
+            <img src="/imgs/project.png" alt="bg">
+          </div>
+          <!-- End Last Project Progress Widget -->
+          <!-- Start Reminders Widget -->
+          <div class="reminders p-[20px] bg-white rounded-[10px] relative">
+            <h2 class="mt-0 mb-[25px]">Reminders</h2>
+            <ul class="m-0 ">
+              <li class="flex items-center mt-[15px]">
+                <span class="key bg-[--blue-color] mr-[15px] rounded-[50%] block"></span>
+                <div class="pl-[15px] blue">
+                  <p class="text-[14px] font-bold mt-0 mb-[5px]">Check My tasks List</p>
+                  <span class="text-[13px] text-[--grey-color]">09/06/2005 - 12:12AM</span>
+                </div>
+              </li>
+              <li class="flex items-center mt-[15px]">
+                <span class="key bg-[--red-color] mr-[15px] rounded-[50%] block"></span>
+                <div class="pl-[15px] red">
+                  <p class="text-[14px] font-bold mt-0 mb-[5px]">Check My tasks List</p>
+                  <span class="text-[13px] text-[--grey-color]">09/06/2005 - 12:12AM</span>
+                </div>
+              </li>
+              <li class="flex items-center mt-[15px]">
+                <span class="key bg-[--green-color] mr-[15px] rounded-[50%] block"></span>
+                <div class="pl-[15px] green ">
+                  <p class="text-[14px] font-bold mt-0 mb-[5px]">Check My tasks List</p>
+                  <span class="text-[13px] text-[--grey-color]">09/06/2005 - 12:12AM</span>
+                </div>
+              </li>
+              <li class="flex items-center mt-[15px]">
+                <span class="key bg-[--orange-color] mr-[15px] rounded-[50%] block"></span>
+                <div class="pl-[15px] orange">
+                  <p class="text-[14px] font-bold mt-0 mb-[5px]">Check My tasks List</p>
+                  <span class="text-[13px] text-[--grey-color]">09/06/2005 - 12:12AM</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <!-- End Reminders Widget -->
+          <!-- Start Latest Post Widget -->
+          <div class="latest-post p-[20px] bg-white rounded-[10px] relative">
+            <h2 class="mt-0 mb-[25px]">Latest Post</h2>
+            <div class="top flex items-center">
+              <img class="avatar mr-[15px]" src="/imgs/avatar.png" alt="">
+              <div class="info">
+                <span class="block mb-[5px] font-bold">Obaid Allah</span>
+                <span class="text-[--grey-color]">About 4 Hours Ago</span>
+              </div>
+            </div>
+            <div class="post-content txt-c-mobile  pt-[20px] pb-[20px] mt-[20px] mb-[20px]">
+              You can fool all of the people some of the time, and some of the people all of the time, but you can't fool all of the people all of the time.
+            </div>
+            <div class="post-stats between-flex text-[--grey-color]">
+              <div>
+                <i class="fa-regular fa-heart"></i>
+                <span>1.8K</span>
+              </div>
+              <div>
+                <i class="fa-regular fa-comments"></i>
+                <span>500</span>
+              </div>
+            </div>
+          </div>
+          <!-- End Latest Post Widget -->
+          <!-- start social Media Stats Widget -->
+          <div class="social-media p-[20px] bg-white rounded-[10px] relative">
+            <h2 class="mt-0 mb-[25px]">Social Media Stats</h2>
+            <div class="box twitter p-[15px] relative mb-[10px] between-flex">
+              <i class="fa-brands fa-twitter fa-2x text-white h-full center-flex"></i>
+              <span>90K Followers</span>
+              <a class="text-[13px] text-white btn-shape" href="#">Follow</a>
+            </div>
+            <div class="box facebook p-[15px] relative mb-[10px] between-flex">
+              <i class="fa-brands fa-facebook fa-2x text-white h-full center-flex"></i>
+              <span>90K Followers</span>
+              <a class="text-[13px] text-white btn-shape" href="#">Follow</a>
+            </div>
+            <div class="box youtube p-[15px] relative mb-[10px] between-flex">
+              <i class="fa-brands fa-youtube fa-2x text-white h-full center-flex"></i>
+              <span>90K Followers</span>
+              <a class="text-[13px] text-white btn-shape" href="#">Follow</a>
+            </div>
+            <div class="box linkedin p-[15px] relative mb-[10px] between-flex">
+              <i class="fa-brands fa-linkedin fa-2x text-white h-full center-flex"></i>
+              <span>90K Followers</span>
+              <a class="text-[13px] text-white btn-shape" href="#">Follow</a>
+            </div>
+          </div>
+          <!-- End social Media Stats Widget -->
+        </div>
+        <!-- Start Projects Table  -->
+        <div class="projects p-[20px] bg-white rounded-[10px] m-[20px]">
+          <h2 class="mt-0 mb-[20px]">Projects</h2>
+          <div class="responsive-table">
+            <table class="text-[15px] w-full">
+              <thead>
+                <tr>
+                  <td>Name</td>
+                  <td>Finish Date</td>
+                  <td>Client</td>
+                  <td>Price</td>
+                  <td>Team</td>
+                  <td>Status</td>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Ministry Wikipedia</td>
+                  <td>10 May 2022</td>
+                  <td>Ministry</td>
+                  <td>$5000</td>
+                  <td class="flex">
+                    <img src="./imgs/team-01.png" alt="">
+                    <img src="./imgs/team-02.png" alt="">
+                    <img src="./imgs/team-03.png" alt="">
+                    <img src="./imgs/team-04.png" alt="">
+                  </td>
+                  <td>
+                    <span class="label bg-[--orange-color] text-white btn-shape">Pending</span>
+                  </td>
+                </tr>
+                <tr>
+                  <td>Ministry Wikipedia</td>
+                  <td>10 May 2022</td>
+                  <td>Ministry</td>
+                  <td>$5000</td>
+                  <td class="flex">
+                    <img src="./imgs/team-01.png" alt="">
+                    <img src="./imgs/team-02.png" alt="">
+                    <img src="./imgs/team-03.png" alt="">
+                    <img src="./imgs/team-04.png" alt="">
+                  </td>
+                  <td>
+                    <span class="label bg-[--orange-color] text-white btn-shape">Pending</span>
+                  </td>
+                </tr>
+                <tr>
+                  <td>Ministry Wikipedia</td>
+                  <td>10 May 2022</td>
+                  <td>Ministry</td>
+                  <td>$5000</td>
+                  <td class="flex">
+                    <img src="./imgs/team-01.png" alt="">
+                    <img src="./imgs/team-02.png" alt="">
+                    <img src="./imgs/team-03.png" alt="">
+                    <img src="./imgs/team-04.png" alt="">
+                  </td>
+                  <td>
+                    <span class="label bg-[--orange-color] text-white btn-shape">Pending</span>
+                  </td>
+                </tr>
+                <tr>
+                  <td>Ministry Wikipedia</td>
+                  <td>10 May 2022</td>
+                  <td>Ministry</td>
+                  <td>$5000</td>
+                  <td class="flex">
+                    <img src="./imgs/team-01.png" alt="">
+                    <img src="./imgs/team-02.png" alt="">
+                    <img src="./imgs/team-03.png" alt="">
+                    <img src="./imgs/team-04.png" alt="">
+                  </td>
+                  <td>
+                    <span class="label bg-[--orange-color] text-white btn-shape">Pending</span>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <!-- End Projects Table  -->
+    </div>
+  </div>
+</body>
+<script src="./script.js"></script>
+</html>

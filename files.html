@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="./imgs/dash.png">
+    <link rel="stylesheet" href="./dist/style.css">
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/framework.css">
+    <title>Files</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;500&#038;display=swap" rel="stylesheet" />
+  </head>
+
+  <body>
+    <div class="page flex">
+      <div class="sidebar bg-white p-[20px] relative">
+        <h3 class="relative text-center mt-0 font-bold">Obaid Allah</h3>
+        <ul>
+          <li>
+            <a class="flex items-center text-[14px] text-black rounded-[6px] p-[10px]" href="index.html">
+              <i class="fa-solid fa-chart-line"></i>
+              <span>Dashboard</span>
+            </a>
+          </li>
+          <li>
+            <a class="flex items-center text-[14px] text-black rounded-[6px] p-[10px]" href="settings.html">
+              <i class="fa-solid fa-gear fa-fw"></i>
+              <span>Settings</span>
+            </a>
+          </li>
+          <li>
+            <a class="flex items-center text-[14px] text-black rounded-[6px] p-[10px]" href="profile.html">
+              <i class="fa-solid fa-user fa-fw"></i>
+              <span>Profile</span>
+            </a>
+          </li>
+          <li>
+            <a class="flex items-center text-[14px] text-black rounded-[6px] p-[10px]" href="projects.html">
+              <i class="fa-solid fa-diagram-project fa-fw"></i>
+              <span>Projects</span>
+            </a>
+          </li>
+          <li>
+            <a class="flex items-center text-[14px] text-black rounded-[6px] p-[10px]" href="courses.html">
+              <i class="fa-solid fa-graduation-cap fa-fw"></i>
+              <span>Courses</span>
+            </a>
+          </li>
+          <li>
+            <a class="flex items-center text-[14px] text-black rounded-[6px] p-[10px]" href="friends.html">
+              <i class="fa-regular fa-circle-user fa-fw"></i>
+              <span>Friends</span>
+            </a>
+          </li>
+          <li>
+            <a class="active flex items-center text-[14px] text-black rounded-[6px] p-[10px]" href="files.html">
+              <i class="fa-regular fa-file fa-fw"></i>
+              <span>Files</span>
+            </a>
+          </li>
+          <li>
+            <a class=" flex items-center text-[14px] text-black rounded-[6px] p-[10px]" href="plans.html">
+              <i class="fa-regular fa-credit-card fa-fw"></i>
+              <span>Plans</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="content w-full">
+        <!-- Start Head -->
+        <div class="head bg-white p-[15px] between-flex">
+          <div class="search relative">
+            <input class="p-[10px]" type="search" placeholder="Search...">
+          </div>
+          <div class="icons flex items-center">
+            <span class="notification relative">
+              <i class="fa-regular fa-bell fa-lg"></i>
+            </span>
+            <img src="./imgs/avatar.png" alt="">
+          </div>
+        </div>
+        <!-- End Head -->
+        <h1 class="relative">Files</h1>
+        <div class="files-page flex m-[20px] gap-[20px]">
+          <div class="files-stats p-[20px] bg-white">
+            <h2 class="mt-0 mb-[15px] text-c-mobile">Files Statistics</h2>
+            <div class="flex items-center border-eee p-[10px] rounded-[6px] mb-[15px] text-[13px]">
+              <i class="fa-regular fa-file-pdf fa-lg text-[--blue-color] center-flex blue icon"></i>
+              <div class="info">
+                <span>PDF Files</span>
+                <span class="block text-[--grey-color] mt-[5px]">130 Files</span>
+              </div>
+              <div class="size text-[--grey-color]">6.5GB</div>
+            </div>
+            <div class="flex items-center border-eee p-[10px] rounded-[6px] mb-[15px] text-[13px]">
+              <i class="fa-regular fa-images fa-lg text-[--green-color] center-flex green icon"></i>
+              <div class="info">
+                <span>Images</span>
+                <span class="block text-[--grey-color] mt-[5px]">100 Files</span>
+              </div>
+              <div class="size text-[--grey-color]">3.2GB</div>
+            </div>
+            <div class="flex items-center border-eee p-[10px] rounded-[6px] mb-[15px] text-[13px]">
+              <i class="fa-regular fa-file-word fa-lg text-[--red-color] center-flex red icon"></i>
+              <div class="info">
+                <span>Word Files</span>
+                <span class="block text-[--grey-color] mt-[5px]">110 Files</span>
+              </div>
+              <div class="size text-[--grey-color]">2.7GB</div>
+            </div>
+            <div class="flex items-center border-eee p-[10px] rounded-[6px] mb-[15px] text-[13px]">
+              <i class="fa-solid fa-file-csv fa-lg text-[--orange-color] center-flex orange icon"></i>
+              <div class="info">
+                <span>Word Files</span>
+                <span class="block text-[--grey-color] mt-[5px]">110 Files</span>
+              </div>
+              <div class="size text-[--grey-color]">2.7GB</div>
+            </div>
+            <a class="upload text-white text-[13px] rounded-[6px] block w-fit bg-[--blue-color]" href="#">
+              <i class="fa-solid fa-angles-up mr-[10px]"></i>
+              Upload
+            </a>
+          </div>
+          <div class="files-content grid gap-[20px]">
+            <div class="file bg-white p-[10px] rounded-[10px]">
+              <i class="fa-solid fa-download text-[--grey-color] absolute"></i>
+              <div class="icon text-center">
+                <img class="mt-[15px] mb-[15px]" src="./imgs/pdf.svg" alt="">
+              </div>
+              <div class="text-center mb-[10px] text-[14px]">my-file.pdf</div>
+              <p class="text-[--grey-color] text-[13px]">Elzero</p>
+              <div class="info between-flex mt-[10px] pt-[10px] text-[13px] text-[--grey-color]">
+                <span>20/06/2020</span>
+                <span>5.5MB</span>
+              </div>
+            </div>
+            <div class="file bg-white p-[10px] rounded-[10px]">
+              <i class="fa-solid fa-download text-[--grey-color] absolute"></i>
+              <div class="icon text-center">
+                <img decoding="async" class="mt-[15px] mb-[15px]" src="imgs/avi.svg" alt="" />
+              </div>
+              <div class="text-center mb-[10px] text-[14px]">my-file.avi</div>
+              <p class="text-[--grey-color] text-[13px]">Admin</p>
+              <div class="info between-flex mt-[10px] pt-[10px] text-[13px] text-[--grey-color]">
+                <span>16/5/2021</span>
+                <span>12.5MB</span>
+              </div>
+            </div>
+            <div class="file bg-white p-[10px] rounded-[10px]">
+              <i class="fa-solid fa-download text-[--grey-color] absolute"></i>
+              <div class="icon text-center">
+                <img decoding="async" class="mt-[15px] mb-[15px]" src="imgs/eps.svg" alt="" />
+              </div>
+              <div class="text-center mb-[10px] text-[14px]">my-file.eps</div>
+              <p class="text-[--grey-color] text-[13px]">Uploader</p>
+              <div class="info between-flex mt-[10px] pt-[10px] text-[13px] text-[--grey-color]">
+                <span>16/5/2021</span>
+                <span>2.7MB</span>
+              </div>
+            </div>
+            <div class="file bg-white p-[10px] rounded-[10px]">
+              <i class="fa-solid fa-download text-[--grey-color] absolute"></i>
+              <div class="icon text-center">
+                <img decoding="async" class="mt-[15px] mb-[15px]" src="imgs/psd.svg" alt="" />
+              </div>
+              <div class="text-center mb-[10px] text-[14px]">my-file.psd</div>
+              <p class="text-[--grey-color] text-[13px]">Osama</p>
+              <div class="info between-flex mt-[10px] pt-[10px] text-[13px] text-[--grey-color]">
+                <span>16/5/2021</span>
+                <span>15.1MB</span>
+              </div>
+            </div>
+            <div class="file bg-white p-[10px] rounded-[10px]">
+              <i class="fa-solid fa-download text-[--grey-color] absolute"></i>
+              <div class="icon text-center">
+                <img decoding="async" class="mt-[15px] mb-[15px]" src="imgs/avi.svg" alt="" />
+              </div>
+              <div class="text-center mb-[10px] text-[14px]">my-file.avi</div>
+              <p class="text-[--grey-color] text-[13px]">Admin</p>
+              <div class="info between-flex mt-[10px] pt-[10px] text-[13px] text-[--grey-color]">
+                <span>16/5/2021</span>
+                <span>12.5MB</span>
+              </div>
+            </div>
+            <div class="file bg-white p-[10px] rounded-[10px]">
+              <i class="fa-solid fa-download text-[--grey-color] absolute"></i>
+              <div class="icon text-center">
+                <img decoding="async" class="mt-[15px] mb-[15px]" src="imgs/eps.svg" alt="" />
+              </div>
+              <div class="text-center mb-[10px] text-[14px]">my-file.eps</div>
+              <p class="text-[--grey-color] text-[13px]">Uploader</p>
+              <div class="info between-flex mt-[10px] pt-[10px] text-[13px] text-[--grey-color]">
+                <span>16/5/2021</span>
+                <span>2.7MB</span>
+              </div>
+            </div>
+            <div class="file bg-white p-[10px] rounded-[10px]">
+              <i class="fa-solid fa-download text-[--grey-color] absolute"></i>
+              <div class="icon text-center">
+                <img decoding="async" class="mt-[15px] mb-[15px]" src="imgs/psd.svg" alt="" />
+              </div>
+              <div class="text-center mb-[10px] text-[14px]">my-file.psd</div>
+              <p class="text-[--grey-color] text-[13px]">Osama</p>
+              <div class="info between-flex mt-[10px] pt-[10px] text-[13px] text-[--grey-color]">
+                <span>16/5/2021</span>
+                <span>15.1MB</span>
+              </div>
+            </div>
+            <div class="file bg-white p-[10px] rounded-[10px]">
+              <i class="fa-solid fa-download text-[--grey-color] absolute"></i>
+              <div class="icon text-center">
+                <img decoding="async" class="mt-[15px] mb-[15px]" src="imgs/psd.svg" alt="" />
+              </div>
+              <div class="text-center mb-[10px] text-[14px]">my-file.psd</div>
+              <p class="text-[--grey-color] text-[13px]">Osama</p>
+              <div class="info between-flex mt-[10px] pt-[10px] text-[13px] text-[--grey-color]">
+                <span>16/5/2021</span>
+                <span>15.1MB</span>
+              </div>
+            </div>
+            <div class="file bg-white p-[10px] rounded-[10px]">
+              <i class="fa-solid fa-download text-[--grey-color] absolute"></i>
+              <div class="icon text-center">
+                <img decoding="async" class="mt-[15px] mb-[15px]" src="imgs/avi.svg" alt="" />
+              </div>
+              <div class="text-center mb-[10px] text-[14px]">my-file.avi</div>
+              <p class="text-[--grey-color] text-[13px]">Admin</p>
+              <div class="info between-flex mt-[10px] pt-[10px] text-[13px] text-[--grey-color]">
+                <span>16/5/2021</span>
+                <span>12.5MB</span>
+              </div>
+            </div>
+            <div class="file bg-white p-[10px] rounded-[10px]">
+              <i class="fa-solid fa-download text-[--grey-color] absolute"></i>
+              <div class="icon text-center">
+                <img decoding="async" class="mt-[15px] mb-[15px]" src="imgs/eps.svg" alt="" />
+              </div>
+              <div class="text-center mb-[10px] text-[14px]">my-file.eps</div>
+              <p class="text-[--grey-color] text-[13px]">Uploader</p>
+              <div class="info between-flex mt-[10px] pt-[10px] text-[13px] text-[--grey-color]">
+                <span>16/5/2021</span>
+                <span>2.7MB</span>
+              </div>
+            </div>
+            <div class="file bg-white p-[10px] rounded-[10px]">
+              <i class="fa-solid fa-download text-[--grey-color] absolute"></i>
+              <div class="icon text-center">
+                <img decoding="async" class="mt-[15px] mb-[15px]" src="imgs/psd.svg" alt="" />
+              </div>
+              <div class="text-center mb-[10px] text-[14px]">my-file.psd</div>
+              <p class="text-[--grey-color] text-[13px]">Osama</p>
+              <div class="info between-flex mt-[10px] pt-[10px] text-[13px] text-[--grey-color]">
+                <span>16/5/2021</span>
+                <span>15.1MB</span>
+              </div>
+            </div>
+            <div class="file bg-white p-[10px] rounded-[10px]">
+              <i class="fa-solid fa-download text-[--grey-color] absolute"></i>
+              <div class="icon text-center">
+                <img decoding="async" class="mt-[15px] mb-[15px]" src="imgs/avi.svg" alt="" />
+              </div>
+              <div class="text-center mb-[10px] text-[14px]">my-file.avi</div>
+              <p class="text-[--grey-color] text-[13px]">Admin</p>
+              <div class="info between-flex mt-[10px] pt-[10px] text-[13px] text-[--grey-color]">
+                <span>16/5/2021</span>
+                <span>12.5MB</span>
+              </div>
+            </div>
+            <div class="file bg-white p-[10px] rounded-[10px]">
+              <i class="fa-solid fa-download text-[--grey-color] absolute"></i>
+              <div class="icon text-center">
+                <img decoding="async" class="mt-[15px] mb-[15px]" src="imgs/psd.svg" alt="" />
+              </div>
+              <div class="text-center mb-[10px] text-[14px]">my-file.psd</div>
+              <p class="text-[--grey-color] text-[13px]">Osama</p>
+              <div class="info between-flex mt-[10px] pt-[10px] text-[13px] text-[--grey-color]">
+                <span>16/5/2021</span>
+                <span>15.1MB</span>
+              </div>
+            </div>
+            <div class="file bg-white p-[10px] rounded-[10px]">
+              <i class="fa-solid fa-download text-[--grey-color] absolute"></i>
+              <div class="icon text-center">
+                <img decoding="async" class="mt-[15px] mb-[15px]" src="imgs/avi.svg" alt="" />
+              </div>
+              <div class="text-center mb-[10px] text-[14px]">my-file.avi</div>
+              <p class="text-[--grey-color] text-[13px]">Admin</p>
+              <div class="info between-flex mt-[10px] pt-[10px] text-[13px] text-[--grey-color]">
+                <span>16/5/2021</span>
+                <span>12.5MB</span>
+              </div>
+            </div>
+            <div class="file bg-white p-[10px] rounded-[10px]">
+              <i class="fa-solid fa-download text-[--grey-color] absolute"></i>
+              <div class="icon text-center">
+                <img decoding="async" class="mt-[15px] mb-[15px]" src="imgs/eps.svg" alt="" />
+              </div>
+              <div class="text-center mb-[10px] text-[14px]">my-file.eps</div>
+              <p class="text-[--grey-color] text-[13px]">Uploader</p>
+              <div class="info between-flex mt-[10px] pt-[10px] text-[13px] text-[--grey-color]">
+                <span>16/5/2021</span>
+                <span>2.7MB</span>
+              </div>
+            </div>
+            <div class="file bg-white p-[10px] rounded-[10px]">
+              <i class="fa-solid fa-download text-[--grey-color] absolute"></i>
+              <div class="icon text-center">
+                <img decoding="async" class="mt-[15px] mb-[15px]" src="imgs/psd.svg" alt="" />
+              </div>
+              <div class="text-center mb-[10px] text-[14px]">my-file.psd</div>
+              <p class="text-[--grey-color] text-[13px]">Osama</p>
+              <div class="info between-flex mt-[10px] pt-[10px] text-[13px] text-[--grey-color]">
+                <span>16/5/2021</span>
+                <span>15.1MB</span>
+              </div>
+            </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+
+</html>
